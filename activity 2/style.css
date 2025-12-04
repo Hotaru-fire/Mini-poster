@@ -1,0 +1,25 @@
+body {
+    background-image: url(background.jpg);
+}
+
+.content {
+    color: rgb(37, 4, 4);
+    text-align: center;
+    font-size: large;
+}
+
+.container {
+    text-align: center;
+}
+
+.drinks {
+    color: rgb(37, 4, 4);
+    text-align: center;
+    font-size: large;
+}
+
+.desserts {
+    color: rgb(37, 4, 4);
+    text-align: center;
+    font-size: large;
+}
